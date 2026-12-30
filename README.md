@@ -39,6 +39,6 @@
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unrealengine/unrealengine-original.svg" alt="Unreal Engine" width="40" height="40"/>
   </a>
   <a href="https://create.roblox.com/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Roblox_Studio-00A2FF?style=for-the-badge&logo=robloxstudio&logoColor=white" alt="Roblox Studio" height="40"/>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Roblox_Studio_icon_2025.svg/500px-Roblox_Studio_icon_2025.svg.png" alt="Roblox Studio" height="40"/>
   </a>
 </p>
