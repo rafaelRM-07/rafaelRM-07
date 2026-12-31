@@ -21,7 +21,7 @@
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" alt="Swift" width="40" height="40"/>
   </a>
   <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://tse1.mm.bing.net/th/id/OIP.bbywW1Ut_ZN8a9H3KYF6TgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="MongoDB" width="40" height="40"/>
+    <img src="https://1000logos.net/wp-content/uploads/2020/08/MongoDB-Emblem-2048x1280.jpg" alt="MongoDB" width="40" height="40"/>
   </a>
   <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/>
